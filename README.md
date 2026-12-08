@@ -1,0 +1,1 @@
+A Java-based Electronics Store Billing System that simplifies the billing process by allowing users to enter customer details, select electronic products, enter quantities, and automatically calculate the total bill. It uses Scanner, switch-case, variables, and arithmetic operations to generate accurate billing summaries.
